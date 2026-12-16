@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Campus Lost and Found",
+    "slug": "campus-lost-found",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "campuslostfound",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.campus.lostandfound",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Campus Lost and Found to choose a photo of a found item."
+        }
+      ]
+    ]
+  }
+}
